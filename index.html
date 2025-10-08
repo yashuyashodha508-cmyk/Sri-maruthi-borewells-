@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sri Maruthi Borewells</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#home"><img src="images/logo.png" alt="Sri Maruthi Borewells logo"></a>
+      <button class="nav-toggle" aria-label="toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section id="home" class="hero" role="img" aria-label="Hero image">
+      <div class="hero-bg" style="background-image: url('images/hero.jpg')"></div>
+      <div class="hero-content container">
+        <h1>Sri Maruthi Borewells</h1>
+        <p>Reliable borewell drilling, casing & re-bore services in Davangere.</p>
+        <a class="btn" href="#contact">Request a Quote</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="services" class="section services">
+      <div class="container">
+        <h2>Our Services</h2>
+        <div class="grid">
+          <div class="card"><h3>Drilling</h3><p>Drilling with multiple depth options and competitive rates.</p></div>
+          <div class="card"><h3>Casing & Pipes</h3><p>PVC & MS casing pipe installation and welding services.</p></div>
+          <div class="card"><h3>Re-Bore & Filter</h3><p>Re-boring, filter installation and maintenance services.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h2>Contact</h2>
+          <p><strong>Address:</strong><br>#709/138, Siddaganga Badavane, 2nd Cross,<br>Behind SS Hospital, Davangere - 577005</p>
+          <p><strong>Phone:</strong><br>94480 08266 | 96321 20286</p>
+          <p><strong>Note:</strong> Call or message us to request a site visit or quote.</p>
+        </div>
+        <form class="contact-form" onsubmit="submitForm(event)">
+          <label><span>Name</span><input type="text" name="name" placeholder="Your name" required></label>
+          <label><span>Phone</span><input type="tel" name="phone" placeholder="Phone number" required></label>
+          <label><span>Message</span><textarea name="message" rows="4" placeholder="Details about your requirement"></textarea></label>
+          <button class="btn" type="submit">Send message</button>
+          <p class="small muted">This form is static. To receive submissions, hook it to a server or services like Formspree.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© 2025 Sri Maruthi Borewells · Davangere</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
